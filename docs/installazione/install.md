@@ -319,7 +319,7 @@
     
          ![kodi_mandra_settings2](../images/kodi_mandra_settings2.jpg)
          
-      8. Nella maschera inserire la password presa dal bot `@mandrakodibot`  tramite il pulsante dedicato e premere **OK** <br> 
+      8. Nella maschera inserire la password presa dal bot `@mandrakodibot`  tramite il pulsante dedicato e premere **OK** <br>ATTENZIONE: la password è utilizzabile su più dispositivi anche contemporaneamente e su reti diverse, è **personale**  e qualunque uso inappropriato verrà sanzionato con l'espulsione dal gruppo<br>
 
      ![mandrakodi_bot_psw](../images/mandrakodi_bot_psw.png)<br> Per eventuali errori consultare la sezione "[FAQ](../faq/faq.md)"
      
