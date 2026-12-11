@@ -96,7 +96,11 @@
     **Motivo:** Si è corrotto il file delle impostazioni [(Foto)](../images/mandrakodi_settings_error.jpeg){ target="_blank" }<br>
     **Soluzione:** Entrare in Mandrakodi, sezione "Help Me", premere "**Delete Settings**"[(Foto)](../images/mandrakodi_settings_reset.png){ target="_blank" }<br> Qualora persistano ulteriori problemi disinstallare Mandrakodi confermando eliminazione dati, uscire da Kodi, pulire cache e riavviare il dispositivo 
 
-??? info "25) Posso aggiungere contenuti alla sezione "Preferiti" di Kodi?"
+??? info "25) Con la mia password  come gestisco i miei dispositivi?"
+    **Motivo:** La password è **PERSONALE** e qualunque uso inappropriato verrà sanzionato con l'espulsione dal gruppo<br>
+    **Soluzione:** * La password è utilizzabile su **più dispositivi** anche contemporaneamente e su reti diverse 
+    
+??? info "26) Posso aggiungere contenuti alla sezione "Preferiti" di Kodi?"
     **Motivo:** NO, l'addon recupera i link dei contenuti di volta in volta per mantenerli aggiornati<br>
     **Soluzione:** **Non aggiungere MAI** link / sezioni nei "**Preferiti**" di Kodi 
     
