@@ -98,7 +98,7 @@
 
 ??? info "25) Con la mia password  come gestisco i miei dispositivi?"
     **Motivo:** La password è **PERSONALE** e qualunque uso inappropriato verrà sanzionato con l'espulsione dal gruppo<br>
-    **Soluzione:** La password è utilizzabile su **più dispositivi** anche contemporaneamente e su reti diverse 
+    **Soluzione:** La **propria password** è utilizzabile su **più dispositivi** anche contemporaneamente e su reti diverse 
     
 ??? info "26) Posso aggiungere contenuti alla sezione "Preferiti" di Kodi?"
     **Motivo:** NO, l'addon recupera i link dei contenuti di volta in volta per mantenerli aggiornati<br>
