@@ -179,6 +179,9 @@
     **Play all'interno di Kodi**
 
     * Avviare Kodi
+    * Entrare in Mandrakodi, sezione “**HELP ME!**”
+    * Cliccare "PLAYER .XML (org.free.aceserve)" e confermare
+    * Uscire da Kodi e rientrare
     * In Mandrakodi avviare un link Ace
     * Usare opzione "**ENGINE**"
 
