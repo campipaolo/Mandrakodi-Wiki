@@ -8,12 +8,14 @@
 <script>
 async function estraiMandraKodi() {
   const box = document.getElementById('risultato-zip');
-  box.innerHTML = '⏳ Lettura ed estrazione di MandraKodi.zip in corso...';
+  box.innerHTML = '⏳ Lettura ed estrazione dalla Release in corso...';
+
+  const urlRelease = 'https://github.com';
+  const proxyUrl = 'https://corsproxy.io?' + encodeURIComponent(urlRelease);
 
   try {
-    // Legge il file ZIP direttamente dal tuo sito GitHub Pages
-    const response = await fetch('../MandraKodi.zip');
-    if (!response.ok) throw new Error('File non trovato');
+    const response = await fetch(proxyUrl);
+    if (!response.ok) throw new Error('Errore nel recupero del file dalla Release');
     
     const blob = await response.blob();
     const zip = await JSZip.loadAsync(blob);
@@ -24,14 +26,14 @@ async function estraiMandraKodi() {
       if (!fileObj.dir) {
         const contenuto = await fileObj.async('blob');
         const linkDownload = URL.createObjectURL(contenuto);
-        html += `<li><a href="${linkDownload}" download="${nomeFile}">${nomeFile}</a></li>`;
+        html += `<li><a href="${linkDownload}" download="${nomeFile.split('/').pop()}">${nomeFile}</a></li>`;
       }
     }
     html += '</ul>';
     box.innerHTML = html;
 
   } catch (errore) {
-    box.innerHTML = '❌ Errore: assicurati che MandraKodi.zip sia caricato nella cartella docs/ del sito.';
+    box.innerHTML = '❌ Errore: ' + errore.message;
   }
 }
 </script>
