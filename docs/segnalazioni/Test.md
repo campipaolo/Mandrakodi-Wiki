@@ -11,11 +11,11 @@ async function estraiMandraKodi() {
   box.innerHTML = '⏳ Lettura ed estrazione dalla Release in corso...';
 
   const urlRelease = 'https://github.com';
-  const proxyUrl = 'https://corsproxy.io?' + encodeURIComponent(urlRelease);
+  const proxyUrl = 'https://corsproxy.io' + encodeURIComponent(urlRelease);
 
   try {
     const response = await fetch(proxyUrl);
-    if (!response.ok) throw new Error('Errore nel recupero del file dalla Release');
+    if (!response.ok) throw new Error('HTTP ' + response.status + ' nel recupero del file');
     
     const blob = await response.blob();
     const zip = await JSZip.loadAsync(blob);
