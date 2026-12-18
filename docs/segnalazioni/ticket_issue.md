@@ -6,7 +6,7 @@ title: Segnalazioni
 !!! tip "Segnalazioni"
     Da questa pagina è possibile inviare segnalazioni oltre che monitorarne lo stato.<br>Ad ogni apertura viene caricato la tabella "Segnalazioni Attive" con le segnalazioni eventualmente aperte, mentre quando risolte vengono automaticamente eliminate dall'elenco.<br>Non esiste una tempistica certa in merito alla risoluzione della segnalazione stessa, dipende dalla complessità in base a cambiamenti/contromisure della fonte da cui l'addon attinge facendo l'estrapolazione.
 
-!!! warning "ATTENZIONE"
+!!! danger "ATTENZIONE"
     Le segnalazioni vanno fatte solamente quando è **TUTTA LA SEZIONE** non funzionante/accessibile con riportato errore addon e NON per alcuni link non funzionanti (un singolo link, tra tutti quelli presenti, può avere il flusso offline)<br> N.B.: **prima di inviare** la segnalazione, **testare bene** la sezione che presenta errore:<br>- svuotare cache Kodi<br>- dalla sezione "Help Me", cliccare "Update Code" per verificare eventuale aggiornamento addon<br>- verificare di avere correttamente [modificato i DNS sul router](../guide/dns.md#dnsrouter) se possibile o [modificato DNS sul singolo device](../guide/dns.md#dnsdispositivo) su cui è installato Kodi<br> - effettuare <a href="https://dnsleaktest.com" target="_blank">test dns</a> (selezionare "Extended test" e attendere, deve segnare ISP con nome dei dns impostati)<br>- testare sezione da differenti connessioni (fissa/mobile).
 
 !!! success "Inviare una nuova segnalazione"
@@ -123,12 +123,12 @@ title: Segnalazioni
     var offline = base + "search/issues?per_page=100&q=" + encodeURIComponent(
       'repo:' + REPO + ' is:issue is:closed reason:"not planned" label:"sezione non funzionante"' +
       ' -label:duplicata -label:"dns non conformi"');
-
+    
     function leggi(url) {
       return fetch(url, { cache: "no-cache", headers: { "Accept": "application/vnd.github+json" } })
         .then(function(res) { return res.json(); });
     }
-
+    
     Promise.all([leggi(aperte), leggi(offline)])
       .then(function(risposte) {
         var chiuse = risposte[1] && risposte[1].items;
