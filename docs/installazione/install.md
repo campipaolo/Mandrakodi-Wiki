@@ -5,12 +5,12 @@
 !!! warning "Importante"
     Qualora Kodi fosse **pre installato** (es. da Store app del dispositivo) senza essere certi se installato con installer preso da proprio sito web, disinstallare e procedere seguendo istruzioni di seguito a seconda del Sistema Operativo 
 
-!!! tip "Attenzione"
+!!! danger "Attenzione"
     Per un pieno funzionamento di Kodi con tutte le sue dipendenze corrette, **scaricare Kodi dal proprio sito** per i vari Sistemi Operativi seguendo i passaggi sotto riportati
 
 ------
 
-!!! important "Fase 1 - Installazione Kodi"
+!!! success "Fase 1 - Installazione Kodi"
     **Installare** Kodi su Windows/maOS/Linux/Android/iOS/Chiavette/Tv/Box/Firestick
 
 ??? info "Kodi per Windows"
@@ -182,7 +182,7 @@
 
 ------
 
-!!! important "<span id="addon">Fase 2 - Installazione addon Mandrakodi</span>"    
+!!! success "<span id="addon">Fase 2 - Installazione addon Mandrakodi</span>"
     <span id="addon"></span>Installare l'addon **Mandrakodi**
 
 ??? info "Mandrakodi"

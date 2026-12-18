@@ -9,11 +9,11 @@ title: Segnalazioni
 !!! warning "ATTENZIONE"
     Le segnalazioni vanno fatte solamente quando è **TUTTA LA SEZIONE** non funzionante/accessibile con riportato errore addon e NON per alcuni link non funzionanti (un singolo link, tra tutti quelli presenti, può avere il flusso offline)<br> N.B.: **prima di inviare** la segnalazione, **testare bene** la sezione che presenta errore:<br>- svuotare cache Kodi<br>- dalla sezione "Help Me", cliccare "Update Code" per verificare eventuale aggiornamento addon<br>- verificare di avere correttamente [modificato i DNS sul router](../guide/dns.md#dnsrouter) se possibile o [modificato DNS sul singolo device](../guide/dns.md#dnsdispositivo) su cui è installato Kodi<br> - effettuare <a href="https://dnsleaktest.com" target="_blank">test dns</a> (selezionare "Extended test" e attendere, deve segnare ISP con nome dei dns impostati)<br>- testare sezione da differenti connessioni (fissa/mobile).
 
-!!! important "Inviare una nuova segnalazione"
+!!! success "Inviare una nuova segnalazione"
     - Per inviare una segnalazione serve un account GitHub (gratuito): il pulsante "Invia Nuova Segnalazione" apre il modulo su GitHub, dove si accede con il proprio account.
     - Nel modulo compilare tutti i campi obbligatori: controlli preliminari, sezione, dispositivo e conferma finale. La nazione va scelta solo per Sport > Liste Canali > MPD (Nazioni).
     - Prima di aprire il modulo il pulsante verifica in automatico i DNS: la segnalazione si puo inviare solo con i DNS suggeriti dalla wiki (Cloudflare o OpenDNS), altrimenti viene spiegato il motivo.
-- La segnalazione resta associata al proprio nome utente GitHub, che compare nella colonna "Segnalato da".
+    - La segnalazione resta associata al proprio nome utente GitHub, che compare nella colonna "Segnalato da".
     - Eventuali segnalazioni gia presenti non vengono registrate di nuovo: la segnalazione doppia viene chiusa in automatico.
     - Dopo l'invio, ricaricare questa pagina per vedere la segnalazione nella tabella "Segnalazioni Attive".
 
