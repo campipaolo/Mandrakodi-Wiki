@@ -2,7 +2,7 @@
 
 ------
 
-!!! warning "<span id="regole">Gruppo Telegram: regolamento</span>"
+!!! danger "<span id="regole">Gruppo Telegram: regolamento</span>"
 
     * In telegram impostare **nome profilo** (non monosillabi tipo "." e simili) e **foto profilo** (anche generica, *non monocromatica*) "*visibile a tutti*" nelle impostazioni della privacy
     * E' **vietato** *chiedere* **DOVE** vedere cosa, studiate l'addon e imparate le varie sezioni
@@ -15,10 +15,10 @@
     * *Chiunque* che **non si attiene alle regole**, verrà *espulso dal gruppo*<br>
     Si potrà rientrare, ma **dopo 3 espulsioni**, è automatico il **BAN**
 
-!!! tip "<span id="info">Gruppo Telegram: richiedere assistenza"
-     **Prima** di scrivere nel gruppo, **leggere** tutta la sezione [**guide**](../guide/tutorials/) e la sezione [**FAQ**](../faq/faq/). <br> Per segnalare eventuali errori o malfunzionamenti, è **obbligatorio indicare** quanto sotto richiesto.<br> **N.B.:** *Qualunque messaggio che non contenga queste informazioni* sarà **eliminato**, *chi persevera verrà *espulso dal gruppo<br> Si potrà rientrare, ma **dopo 3 espulsioni**, è automatico il **BAN**
+!!! success "<span id="info">Gruppo Telegram: richiedere assistenza</span>"
+     **Prima** di scrivere nel gruppo, **leggere** tutta la sezione [**guide**](../guide/tutorials/) e la sezione [**FAQ**](../faq/faq/). <br> Per segnalare eventuali errori o malfunzionamenti, è **obbligatorio indicare** quanto sotto richiesto.<br> **N.B.:** *Qualunque messaggio che non contenga queste informazioni* sarà **eliminato**, *chi persevera verrà espulso dal gruppo*<br> Si potrà rientrare, ma **dopo 3 espulsioni**, è automatico il **BAN**
 
-!!! tip "Come richiedere assistenza</span>"
+!!! warning "Come richiedere assistenza"
     **Informazioni obbligatorie** per una *corretta richiesta* di assistenza
 
 ??? info "Info obbligatorie per assistenza"
@@ -35,7 +35,7 @@
 
 ------
 
-!!! important "<span id="log">Invio File Log</span>"
+!!! success "<span id="log">Invio File Log</span>"
     Qualora in chat venga richiesto di fornire un "**Log**" seguire le seguenti indicazioni  
 
 ??? info "Invio Log"

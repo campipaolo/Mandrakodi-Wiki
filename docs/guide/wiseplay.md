@@ -10,7 +10,7 @@
 
 ------
 
-!!! important "Fase 1 - Installazione"
+!!! success "Fase 1 - Installazione"
     **Installare** sul proprio dispositivo  
 
 ??? info "Wiseplay per Smartphone/Tablet"
@@ -35,7 +35,7 @@
 
 ------
 
-!!! important "Fase 2 - Importare lista"
+!!! success "Fase 2 - Importare lista"
       
 
 ??? info "Wiseplay/Liftplay"
