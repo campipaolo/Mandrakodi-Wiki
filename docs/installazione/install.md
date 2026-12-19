@@ -183,7 +183,7 @@
 ------
 
 !!! success "<span id="addon">Fase 2 - Installazione addon Mandrakodi</span>"
-    <span id="addon"></span>Installare l'addon **Mandrakodi**
+    Installare l'addon **Mandrakodi**
 
 ??? info "Mandrakodi"
     **Guida Installazione**
