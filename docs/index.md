@@ -5,14 +5,40 @@
   <input type="checkbox" id="natale-neve" class="natale-interruttore">
   <label for="natale-neve">Attiva neve</label>
   <span class="natale-neve" aria-hidden="true">
-    <span class="natale-fiocco"><i></i></span>
-    <span class="natale-fiocco"><i></i></span>
-    <span class="natale-fiocco"><i></i></span>
-    <span class="natale-fiocco"><i></i></span>
-    <span class="natale-fiocco"><i></i></span>
-    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco" style="left:4%;top:8%;font-size:12px;animation-duration:17s;animation-delay:-4s"><i></i></span>
+    <span class="natale-fiocco" style="left:13%;top:56%;font-size:17px;animation-duration:21s;animation-delay:-12s"><i></i></span>
+    <span class="natale-fiocco" style="left:22%;top:18%;font-size:13px;animation-duration:16s;animation-delay:-7s"><i></i></span>
+    <span class="natale-fiocco" style="left:30%;top:70%;font-size:19px;animation-duration:23s;animation-delay:-19s"><i></i></span>
+    <span class="natale-fiocco" style="left:39%;top:40%;font-size:12px;animation-duration:20s;animation-delay:-9s"><i></i></span>
+    <span class="natale-fiocco" style="left:47%;top:5%;font-size:16px;animation-duration:19s;animation-delay:-3s"><i></i></span>
+    <span class="natale-fiocco" style="left:55%;top:78%;font-size:13px;animation-duration:24s;animation-delay:-15s"><i></i></span>
+    <span class="natale-fiocco" style="left:65%;top:28%;font-size:18px;animation-duration:18s;animation-delay:-7s"><i></i></span>
+    <span class="natale-fiocco" style="left:73%;top:58%;font-size:14px;animation-duration:22s;animation-delay:-14s"><i></i></span>
+    <span class="natale-fiocco" style="left:81%;top:12%;font-size:12px;animation-duration:17s;animation-delay:-2s"><i></i></span>
+    <span class="natale-fiocco" style="left:90%;top:69%;font-size:19px;animation-duration:23s;animation-delay:-18s"><i></i></span>
+    <span class="natale-fiocco" style="left:96%;top:35%;font-size:13px;animation-duration:21s;animation-delay:-8s"><i></i></span>
   </span>
 </div>
+
+<script>
+(function () {
+  var scelta = document.getElementById("natale-neve");
+  if (!scelta) return;
+  var livello = scelta.parentNode.querySelector(".natale-neve");
+  var chiave = "mandrakodi-natale-neve";
+  try {
+    var salvata = localStorage.getItem(chiave);
+    if (salvata !== null) scelta.checked = salvata === "1";
+  } catch (e) { /* La neve resta utilizzabile anche senza memoria locale. */ }
+  scelta.addEventListener("change", function () {
+    try { localStorage.setItem(chiave, scelta.checked ? "1" : "0"); } catch (e) {}
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) livello.classList.add("natale-pausa");
+    else livello.classList.remove("natale-pausa");
+  });
+})();
+</script>
 
 ![icon](images/icon.gif)
 
@@ -45,38 +71,50 @@
 .natale-controllo { margin: 0 0 16px; }
 .natale-interruttore { margin: 0 5px 0 0; vertical-align: middle; accent-color: #3f51b5; }
 .natale-controllo label { cursor: pointer; font-size: .8rem; font-weight: 600; vertical-align: middle; }
+/* Neve su tutta la Home: nessuna libreria esterna o canvas.
+   Sui browser senza supporto per pointer-events non si mostra l'overlay. */
 .natale-neve {
-  position: relative; display: none; width: 235px; max-width: 100%; height: 30px;
-  margin: 6px 0 0; overflow: hidden; border-radius: 6px;
-  background: #3f51b5; pointer-events: none;
+  display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+  overflow: hidden; pointer-events: none; z-index: 20;
 }
-.natale-interruttore:checked ~ .natale-neve { display: block; }
-.natale-fiocco { position: absolute; width: 12px; height: 12px; opacity: .94; }
+@supports (pointer-events: none) {
+  .natale-interruttore:checked ~ .natale-neve { display: block; }
+}
+.natale-fiocco {
+  position: absolute; display: block; width: 1em; height: 1em; opacity: .85;
+  pointer-events: none;
+}
 .natale-fiocco::before, .natale-fiocco::after, .natale-fiocco i {
-  content: ""; position: absolute; left: 5px; top: 0; width: 2px; height: 12px;
-  background: #fff; border-radius: 1px; transform-origin: 50% 50%;
+  content: ""; position: absolute; top: 0; left: 44%; width: 12%; height: 100%;
+  background: #fff; border-radius: 1px; box-shadow: 0 0 1px 1px #8ea8c3;
+  transform-origin: 50% 50%;
 }
 .natale-fiocco::after { transform: rotate(60deg); }
 .natale-fiocco i { transform: rotate(-60deg); }
-.natale-fiocco:nth-child(1) { left: 5%; top: 9px; transform: scale(.75); }
-.natale-fiocco:nth-child(2) { left: 23%; top: 1px; transform: scale(.95); }
-.natale-fiocco:nth-child(3) { left: 39%; top: 14px; transform: scale(.60); }
-.natale-fiocco:nth-child(4) { left: 56%; top: 5px; transform: scale(1.05); }
-.natale-fiocco:nth-child(5) { left: 73%; top: 13px; transform: scale(.75); }
-.natale-fiocco:nth-child(6) { left: 91%; top: 2px; transform: scale(.85); }
+[data-md-color-scheme="slate"] .natale-fiocco::before,
+[data-md-color-scheme="slate"] .natale-fiocco::after,
+[data-md-color-scheme="slate"] .natale-fiocco i { box-shadow: 0 0 1px #455b79; }
 @media (prefers-reduced-motion: no-preference) {
   .natale-interruttore:checked ~ .natale-neve .natale-fiocco {
-    animation: natale-neve-leggera 5s linear 3;
+    top: -1.5em !important; animation-name: natale-neve-leggera;
+    animation-timing-function: linear; animation-iteration-count: infinite;
   }
-  .natale-interruttore:checked ~ .natale-neve .natale-fiocco:nth-child(2n) { animation-delay: .7s; }
-  .natale-interruttore:checked ~ .natale-neve .natale-fiocco:nth-child(3n) { animation-delay: 1.2s; }
   @keyframes natale-neve-leggera {
-    0% { transform: translateY(-13px); opacity: 0; }
-    22%, 84% { opacity: .94; }
-    100% { transform: translateY(25px); opacity: 0; }
+    0% { transform: translate(0, 0) rotate(0deg); }
+    100% { transform: translate(24px, calc(100vh + 36px)) rotate(90deg); }
   }
 }
 @media (prefers-reduced-motion: reduce) { .natale-fiocco { animation: none !important; } }
+.natale-pausa .natale-fiocco { animation-play-state: paused !important; }
+@media (max-width: 680px) {
+  .natale-fiocco:nth-child(n+7) { display: none; }
+  .natale-fiocco:nth-child(1) { left: 5% !important; }
+  .natale-fiocco:nth-child(2) { left: 21% !important; }
+  .natale-fiocco:nth-child(3) { left: 37% !important; }
+  .natale-fiocco:nth-child(4) { left: 53% !important; }
+  .natale-fiocco:nth-child(5) { left: 69% !important; }
+  .natale-fiocco:nth-child(6) { left: 85% !important; }
+}
 /* Fine decorazione natalizia. */
 
 .cal-bar {
