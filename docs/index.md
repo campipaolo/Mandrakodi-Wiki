@@ -1,10 +1,84 @@
-# **Benvenuti nella Wiki ufficiale di MandraKodi**
+# **Benvenuti nella Wiki ufficiale di <span class="natale-wordmark">MandraKodi<span class="natale-cappello" aria-hidden="true"><span class="natale-pompon"></span></span></span>**
+
+<!-- Natale: esclusivamente nella Home. -->
+<div class="natale-controllo">
+  <input type="checkbox" id="natale-neve" class="natale-interruttore">
+  <label for="natale-neve">Attiva neve</label>
+  <span class="natale-neve" aria-hidden="true">
+    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco"><i></i></span>
+    <span class="natale-fiocco"><i></i></span>
+  </span>
+</div>
 
 ![icon](images/icon.gif)
 
 
 
 <style>
+/* Natale: cappello statico e neve facoltativa nella sola Home. */
+.natale-wordmark { display: inline-block; white-space: nowrap; }
+.natale-cappello {
+  position: relative; display: inline-block; width: 43px; height: 36px;
+  margin-left: 4px; vertical-align: middle; transform: rotate(12deg);
+  pointer-events: none;
+}
+.natale-cappello::before {
+  content: ""; position: absolute; left: 7px; top: 0; width: 0; height: 0;
+  border-left: 16px solid transparent; border-right: 14px solid transparent;
+  border-bottom: 28px solid #c71d35; transform: rotate(-17deg);
+  transform-origin: 50% 100%;
+}
+.natale-cappello::after {
+  content: ""; position: absolute; left: 2px; top: 24px; width: 40px;
+  height: 10px; box-sizing: border-box; border: 1px solid #aeb8c2;
+  border-radius: 6px; background: #fff;
+}
+.natale-pompon {
+  position: absolute; left: 10px; top: -1px; width: 12px; height: 12px;
+  box-sizing: border-box; border: 1px solid #aeb8c2; border-radius: 50%;
+  background: #fff; z-index: 1;
+}
+.natale-controllo { margin: 0 0 16px; }
+.natale-interruttore { margin: 0 5px 0 0; vertical-align: middle; accent-color: #3f51b5; }
+.natale-controllo label { cursor: pointer; font-size: .8rem; font-weight: 600; vertical-align: middle; }
+.natale-neve {
+  position: relative; display: none; width: 235px; max-width: 100%; height: 30px;
+  margin: 6px 0 0; overflow: hidden; border-radius: 6px;
+  background: #3f51b5; pointer-events: none;
+}
+.natale-interruttore:checked ~ .natale-neve { display: block; }
+.natale-fiocco { position: absolute; width: 12px; height: 12px; opacity: .94; }
+.natale-fiocco::before, .natale-fiocco::after, .natale-fiocco i {
+  content: ""; position: absolute; left: 5px; top: 0; width: 2px; height: 12px;
+  background: #fff; border-radius: 1px; transform-origin: 50% 50%;
+}
+.natale-fiocco::after { transform: rotate(60deg); }
+.natale-fiocco i { transform: rotate(-60deg); }
+.natale-fiocco:nth-child(1) { left: 5%; top: 9px; transform: scale(.75); }
+.natale-fiocco:nth-child(2) { left: 23%; top: 1px; transform: scale(.95); }
+.natale-fiocco:nth-child(3) { left: 39%; top: 14px; transform: scale(.60); }
+.natale-fiocco:nth-child(4) { left: 56%; top: 5px; transform: scale(1.05); }
+.natale-fiocco:nth-child(5) { left: 73%; top: 13px; transform: scale(.75); }
+.natale-fiocco:nth-child(6) { left: 91%; top: 2px; transform: scale(.85); }
+@media (prefers-reduced-motion: no-preference) {
+  .natale-interruttore:checked ~ .natale-neve .natale-fiocco {
+    animation: natale-neve-leggera 5s linear 3;
+  }
+  .natale-interruttore:checked ~ .natale-neve .natale-fiocco:nth-child(2n) { animation-delay: .7s; }
+  .natale-interruttore:checked ~ .natale-neve .natale-fiocco:nth-child(3n) { animation-delay: 1.2s; }
+  @keyframes natale-neve-leggera {
+    0% { transform: translateY(-13px); opacity: 0; }
+    22%, 84% { opacity: .94; }
+    100% { transform: translateY(25px); opacity: 0; }
+  }
+}
+@media (prefers-reduced-motion: reduce) { .natale-fiocco { animation: none !important; } }
+/* Fine decorazione natalizia. */
+
 .cal-bar {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   margin: 15px 0;
