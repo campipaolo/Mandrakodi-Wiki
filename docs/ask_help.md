@@ -22,9 +22,14 @@
     **Informazioni obbligatorie** per una *corretta richiesta* di assistenza
 
 ??? info "Info obbligatorie per assistenza"
+    **INTERA sezione non funzionante:**
+
+    Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
+
+    **Problemi di [installazione](installazione/install.md#addon) o generici:**
+
     **Riportare in chat in unico messaggio**
 
-    * Sezione, sottosezione e link/canale non funzionante 
     * Dispositivo utilizzato, versione sistema operativo, [versione Kodi](https://campipaolo.github.io/Mandrakodi-Wiki/installazione/install/)
     * Gestore internet (Tim, Wind, Vodafone ecc.) fisso/mobile Wifi/Lan/Hotspot 
     * [Dns utilizzati](https://campipaolo.github.io/Mandrakodi-Wiki/guide/dns/), dove sono stati impostati (Device o Router)
