@@ -32,8 +32,8 @@
     * [Dns utilizzati](https://campipaolo.github.io/Mandrakodi-Wiki/guide/dns/), dove sono stati impostati (Device o Router)
     * Esito <a href="https://dnsleaktest.com" target="_blank">test dns</a>
       Selezionare "**Extended test**" e attendere, deve segnare ISP con nome dei dns impostati<br>
-      <br>
-    Segnalazione **INTERA sezione non funzionante:**
+      
+Segnalazione **INTERA sezione non funzionante:**
 
     Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
 
