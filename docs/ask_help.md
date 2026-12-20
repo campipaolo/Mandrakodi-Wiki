@@ -34,7 +34,7 @@
       Selezionare "**Extended test**" e attendere, deve segnare ISP con nome dei dns impostati<br>
       
     Segnalazione **INTERA sezione non funzionante:**
-    Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
+     Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
 
 [:fontawesome-brands-telegram: Entra Nel Gruppo Telegram](https://t.me/mandrakodi_support){.md-button .md-button--primary}
 
