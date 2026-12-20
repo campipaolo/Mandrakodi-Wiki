@@ -22,11 +22,8 @@
     **Informazioni obbligatorie** per una *corretta richiesta* di assistenza
 
 ??? info "Info obbligatorie per assistenza"
-    **INTERA sezione non funzionante:**
-
-    Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
-
-    **Problemi di [installazione](installazione/install.md#addon) o generici:**
+    
+    - **Problemi di [installazione](installazione/install.md#addon) o generici:**
 
     **Riportare in chat in unico messaggio**
 
@@ -34,7 +31,11 @@
     * Gestore internet (Tim, Wind, Vodafone ecc.) fisso/mobile Wifi/Lan/Hotspot 
     * [Dns utilizzati](https://campipaolo.github.io/Mandrakodi-Wiki/guide/dns/), dove sono stati impostati (Device o Router)
     * Esito <a href="https://dnsleaktest.com" target="_blank">test dns</a>
-      Selezionare "**Extended test**" e attendere, deve segnare ISP con nome dei dns impostati
+      Selezionare "**Extended test**" e attendere, deve segnare ISP con nome dei dns impostati<br>
+      <br>
+      - Segnalazione **INTERA sezione non funzionante:**
+
+    Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
 
 [:fontawesome-brands-telegram: Entra Nel Gruppo Telegram](https://t.me/mandrakodi_support){.md-button .md-button--primary}
 
