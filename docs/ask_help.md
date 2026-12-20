@@ -25,7 +25,7 @@
     
      **Riportare in chat in unico messaggio**
         
-   **Problemi di [installazione](installazione/install.md#addon) o generici:**
+    **Problemi di [installazione](installazione/install.md#addon) o generici:**
 
     * Dispositivo utilizzato, versione sistema operativo, [versione Kodi](https://campipaolo.github.io/Mandrakodi-Wiki/installazione/install/)
     * Gestore internet (Tim, Wind, Vodafone ecc.) fisso/mobile Wifi/Lan/Hotspot 
@@ -33,7 +33,7 @@
     * Esito <a href="https://dnsleaktest.com" target="_blank">test dns</a>
       Selezionare "**Extended test**" e attendere, deve segnare ISP con nome dei dns impostati<br>
       <br>
-   Segnalazione **INTERA sezione non funzionante:**
+    Segnalazione **INTERA sezione non funzionante:**
 
     Compilare il modulo nella pagina [**Segnalazioni**](segnalazioni/ticket_issue.md).
 
