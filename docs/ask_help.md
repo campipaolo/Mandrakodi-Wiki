@@ -23,7 +23,7 @@
 
 ??? info "Info obbligatorie per assistenza"
     
-        **Riportare in chat in unico messaggio**
+     **Riportare in chat in unico messaggio**
         
      **Problemi di [installazione](installazione/install.md#addon) o generici:**
 
