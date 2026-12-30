@@ -19,7 +19,7 @@
      **Prima** di scrivere nel gruppo, **leggere** tutta la sezione [**guide**](../guide/tutorials/) e la sezione [**FAQ**](../faq/faq/). <br> Per segnalare eventuali errori o malfunzionamenti, è **obbligatorio indicare** quanto sotto richiesto.<br> **N.B.:** *Qualunque messaggio che non contenga queste informazioni* sarà **eliminato**, *chi persevera verrà espulso dal gruppo*<br> Si potrà rientrare, ma **dopo 3 espulsioni**, è automatico il **BAN**
 
 !!! warning "Come richiedere assistenza"
-    **Informazioni obbligatorie** per una *corretta richiesta* di assistenza
+    **Informazioni obbligatorie** per una *corretta richiesta* di assistenza<br> Richiedere assistenza esclusivamente quando si è nella possibilità di provare con il proprio dispositivo
 
 ??? info "Info obbligatorie per assistenza"
     
