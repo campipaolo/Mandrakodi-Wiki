@@ -107,3 +107,7 @@
 ??? info "27) Non riesco a installare YouTube o le dipendenze dal Repository Ufficiale di Kodi"
     **Motivo:** I server ufficiali di Kodi possono essere temporaneamente non raggiungibili  
     **Soluzione:** Se si usa **Kodi 21 (Omega)**, installare gli zip a mano seguendo la guida [Server Kodi down](../guide/kodi_offline.md), poi proseguire con la [Guida Installazione](../installazione/install.md#addon)
+
+??? info "28) Errore HTTPSConnectionPool"
+    **Motivo:** DNS non impostati o configurati in modo errato.  
+    **Soluzione:** [Modificare i DNS](../guide/dns.md) sul **router**, se possibile<br>In alternativa, [modificare DNS sul singolo device](../guide/dns.md#dnsdispositivo) su cui è installato Kodi
