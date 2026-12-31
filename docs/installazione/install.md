@@ -180,6 +180,10 @@
     <br>
     * Avviare Kodi, confermare attivazione delle dipendenze (senza modificare niente)
 
+!!! warning "Server di Kodi non raggiungibili"
+    Il sito di Kodi non si apre o il **Repository Ufficiale** non risponde? Prima di passare alla Fase 2, installare Kodi, YouTube e le altre dipendenze con questa guida:<br><br>
+    [:material-book-open-page-variant: Server Kodi down](../guide/kodi_offline.md){ .md-button .md-button--primary }
+
 ------
 
 !!! success "<span id="addon">Fase 2 - Installazione addon Mandrakodi</span>"
@@ -226,7 +230,8 @@
          ![kodi_source_select](../images/kodi_source_select.jpg)
     
     * **Fase 2: Installazione Add-on**
-      *Pre-requisito: Installare dal Repository Ufficiale l'add-on YouTube (questo passaggio scaricherà dei componenti aggiuntivi necessari per MandraKodi)*
+      *Pre-requisito: Installare dal Repository Ufficiale l'add-on YouTube (questo passaggio scaricherà dei componenti aggiuntivi necessari per MandraKodi)*<br>
+      Se il Repository Ufficiale non risponde, seguire la guida [Server Kodi down](../guide/kodi_offline.md)
     
       1. Cliccare sulla rotellina delle impostazioni:
     

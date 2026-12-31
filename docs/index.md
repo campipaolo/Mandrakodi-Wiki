@@ -1,42 +1,48 @@
 # **Benvenuti nella Wiki ufficiale di <span class="natale-wordmark">MandraKodi<span class="natale-cappello" aria-hidden="true"><span class="natale-pompon"></span></span></span>**
 
-<!-- Natale: esclusivamente nella Home. -->
-<div class="natale-controllo">
-  <input type="checkbox" id="natale-neve" class="natale-interruttore">
-  <label for="natale-neve">Attiva neve</label>
-  <span class="natale-neve" aria-hidden="true">
-    <span class="natale-fiocco" style="left:4%;top:8%;font-size:12px;animation-duration:17s;animation-delay:-4s"><i></i></span>
-    <span class="natale-fiocco" style="left:13%;top:56%;font-size:17px;animation-duration:21s;animation-delay:-12s"><i></i></span>
-    <span class="natale-fiocco" style="left:22%;top:18%;font-size:13px;animation-duration:16s;animation-delay:-7s"><i></i></span>
-    <span class="natale-fiocco" style="left:30%;top:70%;font-size:19px;animation-duration:23s;animation-delay:-19s"><i></i></span>
-    <span class="natale-fiocco" style="left:39%;top:40%;font-size:12px;animation-duration:20s;animation-delay:-9s"><i></i></span>
-    <span class="natale-fiocco" style="left:47%;top:5%;font-size:16px;animation-duration:19s;animation-delay:-3s"><i></i></span>
-    <span class="natale-fiocco" style="left:55%;top:78%;font-size:13px;animation-duration:24s;animation-delay:-15s"><i></i></span>
-    <span class="natale-fiocco" style="left:65%;top:28%;font-size:18px;animation-duration:18s;animation-delay:-7s"><i></i></span>
-    <span class="natale-fiocco" style="left:73%;top:58%;font-size:14px;animation-duration:22s;animation-delay:-14s"><i></i></span>
-    <span class="natale-fiocco" style="left:81%;top:12%;font-size:12px;animation-duration:17s;animation-delay:-2s"><i></i></span>
-    <span class="natale-fiocco" style="left:90%;top:69%;font-size:19px;animation-duration:23s;animation-delay:-18s"><i></i></span>
-    <span class="natale-fiocco" style="left:96%;top:35%;font-size:13px;animation-duration:21s;animation-delay:-8s"><i></i></span>
-  </span>
+<!-- Natale: esclusivamente nella Home, fino al 6 gennaio 2027 incluso. -->
+<div id="natale-neve" class="natale-neve" aria-hidden="true">
+  <span class="natale-fiocco" style="left:4%;top:8%;font-size:12px;animation-duration:17s;animation-delay:-4s"><i></i></span>
+  <span class="natale-fiocco" style="left:13%;top:56%;font-size:17px;animation-duration:21s;animation-delay:-12s"><i></i></span>
+  <span class="natale-fiocco" style="left:22%;top:18%;font-size:13px;animation-duration:16s;animation-delay:-7s"><i></i></span>
+  <span class="natale-fiocco" style="left:30%;top:70%;font-size:19px;animation-duration:23s;animation-delay:-19s"><i></i></span>
+  <span class="natale-fiocco" style="left:39%;top:40%;font-size:12px;animation-duration:20s;animation-delay:-9s"><i></i></span>
+  <span class="natale-fiocco" style="left:47%;top:5%;font-size:16px;animation-duration:19s;animation-delay:-3s"><i></i></span>
+  <span class="natale-fiocco" style="left:55%;top:78%;font-size:13px;animation-duration:24s;animation-delay:-15s"><i></i></span>
+  <span class="natale-fiocco" style="left:65%;top:28%;font-size:18px;animation-duration:18s;animation-delay:-7s"><i></i></span>
+  <span class="natale-fiocco" style="left:73%;top:58%;font-size:14px;animation-duration:22s;animation-delay:-14s"><i></i></span>
+  <span class="natale-fiocco" style="left:81%;top:12%;font-size:12px;animation-duration:17s;animation-delay:-2s"><i></i></span>
+  <span class="natale-fiocco" style="left:90%;top:69%;font-size:19px;animation-duration:23s;animation-delay:-18s"><i></i></span>
+  <span class="natale-fiocco" style="left:96%;top:35%;font-size:13px;animation-duration:21s;animation-delay:-8s"><i></i></span>
 </div>
 
 <script>
 (function () {
-  var scelta = document.getElementById("natale-neve");
-  if (!scelta) return;
-  var livello = scelta.parentNode.querySelector(".natale-neve");
-  var chiave = "mandrakodi-natale-neve";
-  try {
-    var salvata = localStorage.getItem(chiave);
-    if (salvata !== null) scelta.checked = salvata === "1";
-  } catch (e) { /* La neve resta utilizzabile anche senza memoria locale. */ }
-  scelta.addEventListener("change", function () {
-    try { localStorage.setItem(chiave, scelta.checked ? "1" : "0"); } catch (e) {}
-  });
-  document.addEventListener("visibilitychange", function () {
+  var livello = document.getElementById("natale-neve");
+  if (!livello) return;
+  var cappello = document.querySelector(".natale-cappello");
+  // 7 gennaio 2027, ore 00:00 in Italia (CET, UTC+1).
+  var scadenza = Date.UTC(2027, 0, 6, 23);
+  var timer;
+
+  function aggiornaNatale() {
+    clearTimeout(timer);
+    var restante = scadenza - new Date().getTime();
+    if (restante > 0) {
+      livello.classList.add("natale-attiva");
+      if (cappello) cappello.classList.add("natale-attiva");
+      timer = setTimeout(aggiornaNatale, Math.min(restante, 2147483647));
+    } else {
+      livello.classList.remove("natale-attiva");
+      if (cappello) cappello.classList.remove("natale-attiva");
+    }
     if (document.hidden) livello.classList.add("natale-pausa");
     else livello.classList.remove("natale-pausa");
-  });
+  }
+
+  aggiornaNatale();
+  document.addEventListener("visibilitychange", aggiornaNatale);
+  window.addEventListener("pageshow", aggiornaNatale);
 })();
 </script>
 
@@ -45,13 +51,14 @@
 
 
 <style>
-/* Natale: cappello statico e neve facoltativa nella sola Home. */
+/* Natale: cappello statico e neve automatica nella sola Home, fino al 6 gennaio incluso. */
 .natale-wordmark { display: inline-block; white-space: nowrap; }
 .natale-cappello {
-  position: relative; display: inline-block; width: 43px; height: 36px;
+  position: relative; display: none; width: 43px; height: 36px;
   margin-left: 4px; vertical-align: middle; transform: rotate(12deg);
   pointer-events: none;
 }
+.natale-cappello.natale-attiva { display: inline-block; }
 .natale-cappello::before {
   content: ""; position: absolute; left: 7px; top: 0; width: 0; height: 0;
   border-left: 16px solid transparent; border-right: 14px solid transparent;
@@ -68,9 +75,6 @@
   box-sizing: border-box; border: 1px solid #aeb8c2; border-radius: 50%;
   background: #fff; z-index: 1;
 }
-.natale-controllo { margin: 0 0 16px; }
-.natale-interruttore { margin: 0 5px 0 0; vertical-align: middle; accent-color: #3f51b5; }
-.natale-controllo label { cursor: pointer; font-size: .8rem; font-weight: 600; vertical-align: middle; }
 /* Neve su tutta la Home: nessuna libreria esterna o canvas.
    Sui browser senza supporto per pointer-events non si mostra l'overlay. */
 .natale-neve {
@@ -78,7 +82,7 @@
   overflow: hidden; pointer-events: none; z-index: 20;
 }
 @supports (pointer-events: none) {
-  .natale-interruttore:checked ~ .natale-neve { display: block; }
+  .natale-neve.natale-attiva { display: block; }
 }
 .natale-fiocco {
   position: absolute; display: block; width: 1em; height: 1em; opacity: .85;
@@ -95,7 +99,7 @@
 [data-md-color-scheme="slate"] .natale-fiocco::after,
 [data-md-color-scheme="slate"] .natale-fiocco i { box-shadow: 0 0 1px #455b79; }
 @media (prefers-reduced-motion: no-preference) {
-  .natale-interruttore:checked ~ .natale-neve .natale-fiocco {
+  .natale-neve.natale-attiva .natale-fiocco {
     top: -1.5em !important; animation-name: natale-neve-leggera;
     animation-timing-function: linear; animation-iteration-count: infinite;
   }
